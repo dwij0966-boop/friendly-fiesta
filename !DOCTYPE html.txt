@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>friendly fiesta</title>
+</head>
+<body>
+  <h1>Hello World! My first website is live 😎</h1>
+  <p>Made by me!</p>
+</body>
+</html>
